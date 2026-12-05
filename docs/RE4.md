@@ -2,6 +2,8 @@
 
 [Português (Brasil)](#português-brasil)
 
+> **Experimental.** After an initial successful launch, RE4 later exited at startup with this DLL installed and the REFramework log stopped during D3D12 initialization. The cause was not isolated. Restoring the tester's trial and launching normally through Steam got RE4 running again with REFramework installed.
+
 This recipe is for the **Steam version of Resident Evil 4 Remake**, an RTX 3050 desktop GPU and driver **621.35**. The v0.3.9 tester's automatic mode inferred DX11 from executable imports even though the installed game rendered in DX12. Its bundled NVSmooth30 0.1.0 did not generate frames in the measured run. None of the alternative DLSSG proxy names adds DLSS Frame Generation to an installation without the applicable game integration.
 
 The setup uses **NVSmooth30 0.1.1** with the [621-series driver fix](https://github.com/ItsAdeline/NVSmooth30/pull/4). It checks the Steam installation and SHA-256 hashes, stages `version.dll` through the tester's backup journal, and preserves the REFramework loader. The backend is extracted from a verified ~169 MB [release archive](https://github.com/ShyVortex/OptiScaler-NR-PreSR-MFG/releases/tag/v0.9.90). The rest of that package stays out of the game directory. Other GPU and driver combinations have not been validated by this recipe.
@@ -31,6 +33,8 @@ powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\tools\Setup-RE4Framege
 ```
 
 ## Português Brasil
+
+> **Experimental.** Depois de uma abertura bem-sucedida, o RE4 voltou a fechar na inicialização com essa DLL instalada. O log do REFramework parou durante a inicialização do DX12, mas a causa ainda não foi isolada. A restauração do teste fez o jogo voltar a abrir pela Steam com o REFramework instalado.
 
 Use esta receita para **Resident Evil 4 Remake na Steam**, **RTX 3050 desktop** e driver NVIDIA **621.35**. O jogo estava rodando em DX12, apesar de o modo Automático do tester v0.3.9 escolher DX11. A versão 0.1.0 do NVSmooth30 inclusa no tester não gerou quadros na medição. O script usa a **0.1.1**, que corrige o carregamento de CUDA nessa série de drivers, e cria backup restaurável.
 

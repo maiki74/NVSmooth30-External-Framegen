@@ -8,7 +8,7 @@
 
 > **Online games and anti-cheat:** Easy Anti-Cheat and other systems that inspect DLLs may block a test, cause startup errors or create account risk. Use offline, unprotected sessions. If an anti-cheat error appears, stop testing and restore the original files. This app does not bypass anti-cheat or guarantee online compatibility.
 
-**Resident Evil 4 Remake + RTX 3050 + NVIDIA 621.35:** start with the [dedicated RE4 setup (English / PT-BR)](docs/RE4.md). The v0.3.9 EXE bundles an older NVSmooth30 backend. Cycling through DLL choices does not update it.
+**Resident Evil 4 Remake + RTX 3050 + NVIDIA 621.35:** see the [experimental RE4 setup and recovery guide (English / PT-BR)](docs/RE4.md). It uses a newer backend but has also failed at startup. Restore the game files if that happens. Cycling through the v0.3.9 DLL choices does not update the backend.
 
 ![Framegen DLL Tester interface](docs/interface.png)
 
