@@ -1,5 +1,7 @@
 # Persistent setup and removal
 
+For **Resident Evil 4 Remake on RTX 3050 + 621.35**, follow [the dedicated setup](RE4.md). This recipe uses a newer backend and its own launch command to apply process-local settings.
+
 Normal temporary tests restore their DLLs when the game exits. Their launch environment belongs to the process started by the tester; Steam does not inherit those values on a later launch. This explains why a temporary test does not automatically configure later Steam launches.
 
 **Keep framegen setup installed** is opt-in and off by default. It works with compatible x64 game executables from Steam or other folders, without requiring a Steam library manifest or App ID. Select the game and current DLL option, then enable the toggle. Installation uses the same durable backup journal as normal tests. The selected option stays installed until explicitly disabled; the app may be closed.
